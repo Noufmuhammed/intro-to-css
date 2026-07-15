@@ -4,6 +4,9 @@
     margin: 20px;
     line-height: 1.6;
     background-color:gray;
+    border: 1px solid white;
+    min-height: 100vh;
+    box-sizing: border-box;
   }
   h1 {
     text-align: center;
@@ -33,3 +36,7 @@
     padding:none;
     text-align: center; */
   }
+  a {
+    text align: center;
+  }
+  
