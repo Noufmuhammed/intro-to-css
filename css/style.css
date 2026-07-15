@@ -1,0 +1,35 @@
+
+  body {
+    font-family: Arial,sans-serif;
+    margin: 20px;
+    line-height: 1.6;
+    background-color:gray;
+  }
+  h1 {
+    text-align: center;
+  }
+  h2 {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  div {
+    text-align: center;
+  }
+  figure {
+    text-align: center;
+  }
+  img {
+    width: 500px;
+    border-radius: 10px;
+  }
+  p {
+    text-align: center;
+  }
+  li {
+    text-align: center;
+  }
+  ol {
+    /* list-style: none;
+    padding:none;
+    text-align: center; */
+  }
